@@ -1,0 +1,17 @@
+# secrets
+.env
+*.tfvars
+
+# python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# terraform (for later)
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# misc
+*.zip
+.DS_Store
